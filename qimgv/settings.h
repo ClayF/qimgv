@@ -310,6 +310,10 @@ public:
     bool showHiddenFiles();
     void setShowHiddenFiles(bool mode);
 
+    // RAW files option
+    bool useRawEmbeddedPreview();
+    void setUseRawEmbeddedPreview(bool mode);
+
 private:
     explicit Settings(QObject *parent = nullptr);
     QSettings *settingsConf, *stateConf, *themeConf;
